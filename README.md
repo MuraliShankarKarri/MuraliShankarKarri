@@ -1,113 +1,67 @@
-<!-- HERO SECTION -->
-<div align="center" style="width:100%;">
-<img src="https://drive.google.com/uc?export=view&id=1dpFsE4Y30IMMAMyz_axMW5i36DZHY3yk" 
-style="width:100%; max-width:1100px; border-radius:18px; box-shadow:0 10px 25px rgba(0,0,0,0.4);" alt="Murali Shankar Banner" />
-</div>
-
-<br>
-
-<div align="center">
-
-<h1>👋 Hey, I'm Murali Shankar Karri!</h1>
-<h3>Frontend Developer | Programmer | Tech Enthusiast</h3>
-
-<p>
-I build <b>responsive and interactive web applications</b> using modern technologies and strong programming fundamentals 🚀
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=muralishankarkarri"><img src="https://www.gitskins.com/api/section/hero?username=muralishankarkarri&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240283971%3Fu%3Da2a5dcd39e73479b98d5cf23e990beff927eee96%26v%3D4" alt="muralishankarkarri hero visual" /></a>
 </p>
 
-<br>
+<p align="center"><b>Murali Shankar</b> · Frontend or full-stack engineer<br/><sub>Building in public on GitHub.</sub></p>
 
-<div align="center">
+<p align="center"><a href="https://github.com/muralishankarkarri">GitHub</a></p>
 
-<a href="#" target="_blank">
-  <img src="https://img.shields.io/badge/🚀_Explore_My_Portfolio-111111?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a><br>
-<sub>✨ Projects | Web Apps | Learning Journey</sub>
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
 
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=muralishankarkarri&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240283971%3Fu%3Da2a5dcd39e73479b98d5cf23e990beff927eee96%26v%3D4" alt="muralishankarkarri projects visual" />
+</p>
 
-</div>
+- [calculatorrr](https://github.com/MuraliShankarKarri/calculatorrr) · ★ 1
+- [MuraliShankarKarri](https://github.com/MuraliShankarKarri/MuraliShankarKarri) · ★ 1
+- [ml-projects](https://github.com/MuraliShankarKarri/ml-projects) · ★ 0 — Two machine learning projects in one place: MNIST digit recognition with a CNN and Iris species clas
+- [projectmentor-ai](https://github.com/MuraliShankarKarri/projectmentor-ai) · ★ 0
+- [Quizzapp](https://github.com/MuraliShankarKarri/Quizzapp) · ★ 0
 
----
+</details>
 
-## 🧠 Developer Profile
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
 
-- 💻 Skilled in HTML, CSS, JavaScript  
-- ⚙️ Strong programming knowledge in C, C++, Python  
-- 🌱 Continuously learning new technologies and improving problem-solving skills  
-- 🔭 Interested in web development and software development  
-- 💡 Focused on building efficient and user-friendly applications  
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=muralishankarkarri&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240283971%3Fu%3Da2a5dcd39e73479b98d5cf23e990beff927eee96%26v%3D4" alt="muralishankarkarri stack visual" />
+</p>
 
----
+</details>
 
-## ⚙️ Tech Stack
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,c,cpp,git" />
-</div>
+<b>5</b> public repositories, <b>2</b> stars, <b>53</b> contributions in the last year, a longest streak of <b>4</b> days and <b>3</b> followers.
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=muralishankarkarri&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240283971%3Fu%3Da2a5dcd39e73479b98d5cf23e990beff927eee96%26v%3D4" alt="muralishankarkarri stats visual" />
+</p>
 
-## 🛠️ What I Love To Build
+</details>
 
-- 🌐 Responsive websites and web applications  
-- ⚡ Interactive UI using JavaScript  
-- 🧩 Problem-solving programs in C/C++  
-- 🔧 Simple and efficient software solutions  
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=muralishankarkarri&theme=neon" alt="muralishankarkarri contribution activity" />
+</p>
 
-## 💻 Projects
+</details>
 
-| Project | Description |
-|----------|-------------|
-| Quiz Website | Interactive quiz app with timer, navigation & scoring |
-| Remind Me App | Task reminder system with notifications |
-| Portfolio Website | Personal responsive portfolio |
-| Todo App | Task management app using JavaScript |
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
 
----
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=muralishankarkarri&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F240283971%3Fu%3Da2a5dcd39e73479b98d5cf23e990beff927eee96%26v%3D4" alt="muralishankarkarri social visual" />
+</p>
 
-## 📚 Currently Learning
+</details>
 
-- Advanced JavaScript  
-- Data Structures & Algorithms  
-- Backend Development  
-- Python Projects  
-
----
-
-## 📬 Connect With Me
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/murali-shankar-karri-1600a3389/">
-<img src="https://img.shields.io/badge/LinkedIn-Murali_Shankar_Karri-blue?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:muralishankar713@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact_Me-D14836?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.instagram.com/vincentius__inc?stkn=MXJldWl5NjBiMm5jdA%3D%3D">
-<img src="https://img.shields.io/badge/Instagram-vincentius__inc-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
-<a href="https://codeforces.com/profile/Muralishankar_18">
-<img src="https://img.shields.io/badge/Codeforces-Muralishankar_18?style=for-the-badge&logo=Codeforces"/>
-</a>
-
-</div>
-
----
-
-## 🎯 Vision
-
-> ⚡ *I aim to grow as a developer by building real-world projects and continuously improving my skills.*
-
----
-
-<div align="center">
-
-### 🚀 Let’s build and learn together 🚀
-
-</div>
+<p align="center"><sub>Murali Shankar · Everything hub generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=muralishankarkarri">GitSkins</a></sub></p>
